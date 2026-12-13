@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#09090B"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" stroke="#27272A" stroke-width="4"/>
+  <!-- Four quadrants converging into a central strategic diamond -->
+  <path d="M116 116H236V236H156C133.909 236 116 218.091 116 196V116Z" fill="#E5484D"/>
+  <path d="M276 116H396V196C396 218.091 378.091 236 356 236H276V116Z" fill="#16A374"/>
+  <path d="M276 276H356C378.091 276 396 293.909 396 316V396H276V276Z" fill="#E9B52E"/>
+  <path d="M156 276H236V396H116V316C116 293.909 133.909 276 156 276Z" fill="#3976DF"/>
+  <!-- Precision central arrival nexus -->
+  <path d="M256 176L336 256L256 336L176 256L256 176Z" fill="#09090B" stroke="#FAFAFA" stroke-width="10"/>
+  <circle cx="256" cy="256" r="24" fill="#FAFAFA"/>
+</svg>

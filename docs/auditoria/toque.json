@@ -1,0 +1,30 @@
+[
+  {
+    "engine": "chromium",
+    "version": "158.0.8127.18",
+    "dpr": 3,
+    "errors": [],
+    "steps": [
+      "nome preservado em 41 tamanhos e janela baixa",
+      "menu compacto, rotação e persistência de preferências",
+      "Espaço em Pausar, Escape e retorno ao botão",
+      "dado, seleção de peão após 6 redimensionamentos e recarga pausada",
+      "cancelamento, saída, filtros, replay, avanço e recarga",
+      "treino e redirecionamento"
+    ]
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "dpr": 2,
+    "errors": [],
+    "steps": [
+      "nome preservado em 41 tamanhos e janela baixa",
+      "menu compacto, rotação e persistência de preferências",
+      "Espaço em Pausar, Escape e retorno ao botão",
+      "dado, seleção de peão após 6 redimensionamentos e recarga pausada",
+      "cancelamento, saída, filtros, replay, avanço e recarga",
+      "treino e redirecionamento"
+    ]
+  }
+]

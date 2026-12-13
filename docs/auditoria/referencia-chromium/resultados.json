@@ -1,0 +1,2429 @@
+{
+ "engine": "chromium",
+ "version": "158.0.8127.18",
+ "matrix": [
+  [
+   240,
+   320
+  ],
+  [
+   280,
+   360
+  ],
+  [
+   280,
+   653
+  ],
+  [
+   320,
+   568
+  ],
+  [
+   344,
+   882
+  ],
+  [
+   360,
+   640
+  ],
+  [
+   360,
+   800
+  ],
+  [
+   360,
+   880
+  ],
+  [
+   375,
+   667
+  ],
+  [
+   375,
+   812
+  ],
+  [
+   390,
+   844
+  ],
+  [
+   393,
+   852
+  ],
+  [
+   412,
+   915
+  ],
+  [
+   412,
+   1000
+  ],
+  [
+   414,
+   896
+  ],
+  [
+   430,
+   932
+  ],
+  [
+   440,
+   956
+  ],
+  [
+   480,
+   960
+  ],
+  [
+   540,
+   720
+  ],
+  [
+   600,
+   720
+  ],
+  [
+   640,
+   480
+  ],
+  [
+   673,
+   841
+  ],
+  [
+   720,
+   800
+  ],
+  [
+   820,
+   620
+  ],
+  [
+   768,
+   720
+  ],
+  [
+   1024,
+   768
+  ],
+  [
+   1200,
+   900
+  ],
+  [
+   600,
+   960
+  ],
+  [
+   744,
+   1133
+  ],
+  [
+   768,
+   1024
+  ],
+  [
+   810,
+   1080
+  ],
+  [
+   820,
+   1180
+  ],
+  [
+   834,
+   1194
+  ],
+  [
+   1024,
+   1366
+  ],
+  [
+   1032,
+   1376
+  ],
+  [
+   960,
+   600
+  ],
+  [
+   1080,
+   810
+  ],
+  [
+   1112,
+   834
+  ],
+  [
+   1133,
+   744
+  ],
+  [
+   1180,
+   820
+  ],
+  [
+   1194,
+   834
+  ],
+  [
+   1366,
+   1024
+  ],
+  [
+   1376,
+   1032
+  ],
+  [
+   1024,
+   600
+  ],
+  [
+   1280,
+   720
+  ],
+  [
+   1366,
+   768
+  ],
+  [
+   1440,
+   900
+  ],
+  [
+   1536,
+   864
+  ],
+  [
+   1600,
+   900
+  ],
+  [
+   1728,
+   1117
+  ],
+  [
+   1920,
+   1200
+  ],
+  [
+   1280,
+   1024
+  ],
+  [
+   1920,
+   1080
+  ],
+  [
+   2560,
+   1440
+  ],
+  [
+   2560,
+   1080
+  ],
+  [
+   3440,
+   1440
+  ],
+  [
+   3840,
+   1600
+  ],
+  [
+   5120,
+   1440
+  ],
+  [
+   7680,
+   2160
+  ],
+  [
+   3840,
+   2160
+  ],
+  [
+   5120,
+   2880
+  ],
+  [
+   6016,
+   3384
+  ],
+  [
+   7680,
+   4320
+  ],
+  [
+   279,
+   417
+  ],
+  [
+   280,
+   417
+  ],
+  [
+   281,
+   417
+  ],
+  [
+   319,
+   417
+  ],
+  [
+   320,
+   417
+  ],
+  [
+   321,
+   417
+  ],
+  [
+   359,
+   417
+  ],
+  [
+   360,
+   417
+  ],
+  [
+   361,
+   417
+  ],
+  [
+   379,
+   417
+  ],
+  [
+   380,
+   417
+  ],
+  [
+   381,
+   417
+  ],
+  [
+   399,
+   417
+  ],
+  [
+   400,
+   417
+  ],
+  [
+   401,
+   417
+  ],
+  [
+   639,
+   417
+  ],
+  [
+   640,
+   417
+  ],
+  [
+   641,
+   417
+  ],
+  [
+   767,
+   417
+  ],
+  [
+   768,
+   417
+  ],
+  [
+   769,
+   417
+  ],
+  [
+   1023,
+   417
+  ],
+  [
+   1024,
+   417
+  ],
+  [
+   1025,
+   417
+  ],
+  [
+   568,
+   320
+  ],
+  [
+   844,
+   390
+  ],
+  [
+   320,
+   240
+  ],
+  [
+   973,
+   311
+  ],
+  [
+   730,
+   356
+  ],
+  [
+   507,
+   691
+  ],
+  [
+   1280,
+   800
+  ],
+  [
+   1024,
+   640
+  ],
+  [
+   853,
+   533
+  ],
+  [
+   640,
+   400
+  ],
+  [
+   320,
+   200
+  ]
+ ],
+ "errors": [],
+ "axe": {
+  "inicio": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span>Começar partida</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #ffffff, background color: #43c98b, font size: 13.5pt (18px), font weight: bold). Expected contrast ratio "
+     ]
+    ]
+   ]
+  ],
+  "partida": [
+   [
+    "aria-prohibited-attr",
+    [
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ]
+    ]
+   ],
+   [
+    "color-contrast",
+    [
+     [
+      "<button type=\"button\" class=\"w-full rounded-2xl border-b-4 active:border-b-0 active:transl",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #ffffff, background color: #ff6268, font size: 24.0pt (32px), font weight: bold). Expected contrast ratio"
+     ]
+    ]
+   ]
+  ],
+  "pausa": [
+   [
+    "aria-prohibited-attr",
+    [
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ]
+    ]
+   ],
+   [
+    "color-contrast",
+    [
+     [
+      "<button type=\"button\" class=\"w-full rounded-2xl bg-[#43C98B] border-b-4 border-[#2CA56D] p",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #ffffff, background color: #43c98b, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio "
+     ]
+    ]
+   ]
+  ],
+  "saida": [
+   [
+    "aria-prohibited-attr",
+    [
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ],
+     [
+      "<div class=\"flex items-center gap-1 mt-1\" aria-label=\"0/4\">",
+      "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+     ]
+    ]
+   ],
+   [
+    "color-contrast",
+    [
+     [
+      "<button type=\"button\" class=\"w-full rounded-2xl border-b-4 active:border-b-0 active:transl",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #ffffff, background color: #ff6268, font size: 24.0pt (32px), font weight: bold). Expected contrast ratio"
+     ],
+     [
+      "<button type=\"button\" class=\"rounded-xl bg-[#FF6268] px-4 py-2 text-xs font-bold text-whit",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #ffffff, background color: #ff6268, font size: 18.0pt (24px), font weight: bold). Expected contrast ratio"
+     ]
+    ]
+   ]
+  ],
+  "history": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">1ª jogada</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Faça sua primeira jogada no tabuleiro.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">1ª vitória</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Coloque seus 4 peões no centro antes de todos.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória no Médio+</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida na dificuldade Médio ou Difícil.</",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória avançada</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida contra adversários avançados.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória no Difícil</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida na dificuldade Difícil.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">10 capturas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Faça 10 capturas ao longo das suas partidas.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">0 capturas sofridas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida sem perder nenhum peão.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">25 casas seguras</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Pare 25 vezes em casas seguras.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vencer após triplo 6</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença mesmo após tirar três 6 seguidos.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<a class=\"text-xs font-bold text-[#3F83DE] hover:underline\" href=\"#/statistics\" data-disco",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.74 (foreground color: #3f83de, background color: #fffdf8, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio "
+     ]
+    ]
+   ]
+  ],
+  "limpar": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">1ª jogada</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Faça sua primeira jogada no tabuleiro.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">1ª vitória</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Coloque seus 4 peões no centro antes de todos.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória no Médio+</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida na dificuldade Médio ou Difícil.</",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória avançada</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida contra adversários avançados.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória no Difícil</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida na dificuldade Difícil.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">10 capturas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Faça 10 capturas ao longo das suas partidas.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">0 capturas sofridas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença uma partida sem perder nenhum peão.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">25 casas seguras</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Pare 25 vezes em casas seguras.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vencer após triplo 6</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.98 (foreground color: #9d9085, background color: #fffaf2, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<p class=\"text-[11px] text-[#5C4E43]\">Vença mesmo após tirar três 6 seguidos.</p>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 4.02 (foreground color: #857a70, background color: #fffaf2, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<button type=\"button\" class=\"rounded-xl bg-[#FF6268] px-4 py-2 text-xs font-bold text-whit",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.91 (foreground color: #ffffff, background color: #ff6268, font size: 18.0pt (24px), font weight: bold). Expected contrast ratio"
+     ]
+    ]
+   ]
+  ],
+  "replay": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span>Reproduzir</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #ffffff, background color: #43c98b, font size: 18.0pt (24px), font weight: bold). Expected contrast ratio "
+     ]
+    ]
+   ]
+  ],
+  "how-to-play": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span>Jogar</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #ffffff, background color: #43c98b, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio o"
+     ],
+     [
+      "<button type=\"button\" class=\"mt-3 rounded-xl bg-[#65A7FF] border-b-2 border-[#3F83DE] px-4",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.46 (foreground color: #ffffff, background color: #65a7ff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio "
+     ]
+    ]
+   ]
+  ],
+  "settings": [],
+  "achievements": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">1ª jogada</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">1ª vitória</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória no Médio+</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória avançada</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vitória no Difícil</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">10 capturas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">0 capturas sofridas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">25 casas seguras</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ],
+     [
+      "<span class=\"text-[11px] font-bold text-[#7C6C5F]\">Vencer após triplo 6</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio "
+     ],
+     [
+      "<div class=\"pt-2 border-t border-[#EADBC8] text-[11px] font-medium text-[#7C6C5F]\">Bloquea",
+      "Fix any of the following:\n  Element has insufficient color contrast of 3.26 (foreground color: #96887b, background color: #fff8ed, font size: 8.3pt (11px), font weight: normal). Expected contrast rati"
+     ]
+    ]
+   ]
+  ],
+  "about": [],
+  "statistics": [],
+  "ai-lab": [
+   [
+    "color-contrast",
+    [
+     [
+      "<span>Simular partidas</span>",
+      "Fix any of the following:\n  Element has insufficient color contrast of 2.1 (foreground color: #ffffff, background color: #43c98b, font size: 18.0pt (24px), font weight: bold). Expected contrast ratio "
+     ]
+    ]
+   ]
+  ]
+ },
+ "states": {
+  "inicio": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "partida": {
+   "240x320": [
+    "document +108",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +120",
+    "content DIV ▲◆●■1234123412341234WWWW +120",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +121"
+   ],
+   "280x360": [
+    "document +68",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +80",
+    "content DIV ▲◆●■1234123412341234WWWW +80",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +81"
+   ],
+   "280x653": [
+    "document +68",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +80",
+    "content DIV ▲◆●■1234123412341234WWWW +80",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +81"
+   ],
+   "320x568": [
+    "document +28",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +40",
+    "content DIV ▲◆●■1234123412341234WWWW +40",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +41"
+   ],
+   "344x882": [
+    "document +4",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +16",
+    "content DIV ▲◆●■1234123412341234WWWW +16",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +17"
+   ],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [
+    "document +69",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +81",
+    "content DIV ▲◆●■1234123412341234WWWW +81",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +82"
+   ],
+   "280x417": [
+    "document +68",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +80",
+    "content DIV ▲◆●■1234123412341234WWWW +80",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +81"
+   ],
+   "281x417": [
+    "document +67",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +79",
+    "content DIV ▲◆●■1234123412341234WWWW +79",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +80"
+   ],
+   "319x417": [
+    "document +29",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +41",
+    "content DIV ▲◆●■1234123412341234WWWW +41",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +42"
+   ],
+   "320x417": [
+    "document +28",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +40",
+    "content DIV ▲◆●■1234123412341234WWWW +40",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +41"
+   ],
+   "321x417": [
+    "document +27",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +39",
+    "content DIV ▲◆●■1234123412341234WWWW +39",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +40"
+   ],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +130"
+   ],
+   "1023x417": [
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +130"
+   ],
+   "1024x417": [
+    "content DIV ▲◆●■1234123412341234WWWW +20",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +130"
+   ],
+   "1025x417": [
+    "content DIV ▲◆●■1234123412341234WWWW +19",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +130"
+   ],
+   "568x320": [],
+   "844x390": [
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +130"
+   ],
+   "320x240": [
+    "document +28",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +40",
+    "content DIV ▲◆●■1234123412341234WWWW +40",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +41"
+   ],
+   "973x311": [],
+   "730x356": [
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +130"
+   ],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +57"
+   ],
+   "320x200": [
+    "document +28",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +40",
+    "content DIV ▲◆●■1234123412341234WWWW +40",
+    "content DIV WWWWWWWWWWWWWWWWWWWWWWWW +41"
+   ],
+   "390x844@200%": []
+  },
+  "pausa": {
+   "240x320": [
+    "document +108"
+   ],
+   "280x360": [
+    "document +68"
+   ],
+   "280x653": [
+    "document +68"
+   ],
+   "320x568": [
+    "document +28"
+   ],
+   "344x882": [
+    "document +4"
+   ],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [
+    "document +134"
+   ],
+   "280x417": [
+    "document +68"
+   ],
+   "281x417": [
+    "document +67"
+   ],
+   "319x417": [
+    "document +29"
+   ],
+   "320x417": [
+    "document +28"
+   ],
+   "321x417": [
+    "document +27"
+   ],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [
+    "document +99"
+   ],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [
+    "document +93"
+   ],
+   "390x844@200%": []
+  },
+  "saida": {
+   "240x320": [
+    "document +108"
+   ],
+   "280x360": [
+    "document +68"
+   ],
+   "280x653": [
+    "document +68"
+   ],
+   "320x568": [
+    "document +28"
+   ],
+   "344x882": [
+    "document +4"
+   ],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [
+    "document +134"
+   ],
+   "280x417": [
+    "document +133"
+   ],
+   "281x417": [
+    "document +132"
+   ],
+   "319x417": [
+    "document +94"
+   ],
+   "320x417": [
+    "document +93"
+   ],
+   "321x417": [
+    "document +92"
+   ],
+   "359x417": [
+    "document +54"
+   ],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [
+    "document +28"
+   ],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [
+    "document +28"
+   ],
+   "390x844@200%": []
+  },
+  "history": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "limpar": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "replay": {
+   "240x320": [
+    "document +137",
+    "content DIV JogarComo jogarHistórico +137",
+    "content DIV ▲◆●■1234123412341234Lanc +149",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +171",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW",
+    "content DIV Reproduzir1×2×4× +25"
+   ],
+   "280x360": [
+    "document +97",
+    "content DIV JogarComo jogarHistórico +97",
+    "content DIV ▲◆●■1234123412341234Lanc +109",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +131",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "280x653": [
+    "document +97",
+    "content DIV JogarComo jogarHistórico +97",
+    "content DIV ▲◆●■1234123412341234Lanc +109",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +131",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "320x568": [
+    "document +57",
+    "content DIV JogarComo jogarHistórico +57",
+    "content DIV ▲◆●■1234123412341234Lanc +69",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +91",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "344x882": [
+    "document +33",
+    "content DIV JogarComo jogarHistórico +33",
+    "content DIV ▲◆●■1234123412341234Lanc +45",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +67",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "360x640": [
+    "document +17",
+    "content DIV JogarComo jogarHistórico +17",
+    "content DIV ▲◆●■1234123412341234Lanc +29",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +51",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "360x800": [
+    "document +17",
+    "content DIV JogarComo jogarHistórico +17",
+    "content DIV ▲◆●■1234123412341234Lanc +29",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +51",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "360x880": [
+    "document +17",
+    "content DIV JogarComo jogarHistórico +17",
+    "content DIV ▲◆●■1234123412341234Lanc +29",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +51",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "375x667": [
+    "document +2",
+    "content DIV ▲◆●■1234123412341234Lanc +14",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +36",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "375x812": [
+    "document +2",
+    "content DIV ▲◆●■1234123412341234Lanc +14",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +36",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "390x844": [
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +21"
+   ],
+   "393x852": [
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +18"
+   ],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [
+    "document +110",
+    "content DIV JogarComo jogarHistórico +110",
+    "content DIV ▲◆●■1234123412341234Lanc +134",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +156",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW",
+    "content DIV Reproduzir1×2×4× +10"
+   ],
+   "280x417": [
+    "document +97",
+    "content DIV JogarComo jogarHistórico +97",
+    "content DIV ▲◆●■1234123412341234Lanc +109",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +131",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "281x417": [
+    "document +96",
+    "content DIV JogarComo jogarHistórico +96",
+    "content DIV ▲◆●■1234123412341234Lanc +108",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +130",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "319x417": [
+    "document +58",
+    "content DIV JogarComo jogarHistórico +58",
+    "content DIV ▲◆●■1234123412341234Lanc +70",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +92",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "320x417": [
+    "document +57",
+    "content DIV JogarComo jogarHistórico +57",
+    "content DIV ▲◆●■1234123412341234Lanc +69",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +91",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "321x417": [
+    "document +56",
+    "content DIV JogarComo jogarHistórico +56",
+    "content DIV ▲◆●■1234123412341234Lanc +68",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +90",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "359x417": [
+    "document +18",
+    "content DIV JogarComo jogarHistórico +18",
+    "content DIV ▲◆●■1234123412341234Lanc +30",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +52",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "360x417": [
+    "document +17",
+    "content DIV JogarComo jogarHistórico +17",
+    "content DIV ▲◆●■1234123412341234Lanc +29",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +51",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "361x417": [
+    "document +16",
+    "content DIV JogarComo jogarHistórico +16",
+    "content DIV ▲◆●■1234123412341234Lanc +28",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +50",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "379x417": [
+    "content DIV ▲◆●■1234123412341234Lanc +10",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +32"
+   ],
+   "380x417": [
+    "content DIV ▲◆●■1234123412341234Lanc +9",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +31"
+   ],
+   "381x417": [
+    "content DIV ▲◆●■1234123412341234Lanc +8",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +30"
+   ],
+   "399x417": [
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +12"
+   ],
+   "400x417": [
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +11"
+   ],
+   "401x417": [
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +10"
+   ],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [
+    "document +57",
+    "content DIV JogarComo jogarHistórico +57",
+    "content DIV ▲◆●■1234123412341234Lanc +69",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +91",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [
+    "document +57",
+    "content DIV JogarComo jogarHistórico +57",
+    "content DIV ▲◆●■1234123412341234Lanc +69",
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +91",
+    "outside SPAN WWWWWWWWWWWWWWWWWWWWWWWW"
+   ],
+   "390x844@200%": [
+    "content DIV Lance 1 de 3WWWWWWWWWWWW +21"
+   ]
+  },
+  "how-to-play": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "settings": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "achievements": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "about": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "statistics": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  },
+  "ai-lab": {
+   "240x320": [],
+   "280x360": [],
+   "280x653": [],
+   "320x568": [],
+   "344x882": [],
+   "360x640": [],
+   "360x800": [],
+   "360x880": [],
+   "375x667": [],
+   "375x812": [],
+   "390x844": [],
+   "393x852": [],
+   "412x915": [],
+   "412x1000": [],
+   "414x896": [],
+   "430x932": [],
+   "440x956": [],
+   "480x960": [],
+   "540x720": [],
+   "600x720": [],
+   "640x480": [],
+   "673x841": [],
+   "720x800": [],
+   "820x620": [],
+   "768x720": [],
+   "1024x768": [],
+   "1200x900": [],
+   "600x960": [],
+   "744x1133": [],
+   "768x1024": [],
+   "810x1080": [],
+   "820x1180": [],
+   "834x1194": [],
+   "1024x1366": [],
+   "1032x1376": [],
+   "960x600": [],
+   "1080x810": [],
+   "1112x834": [],
+   "1133x744": [],
+   "1180x820": [],
+   "1194x834": [],
+   "1366x1024": [],
+   "1376x1032": [],
+   "1024x600": [],
+   "1280x720": [],
+   "1366x768": [],
+   "1440x900": [],
+   "1536x864": [],
+   "1600x900": [],
+   "1728x1117": [],
+   "1920x1200": [],
+   "1280x1024": [],
+   "1920x1080": [],
+   "2560x1440": [],
+   "2560x1080": [],
+   "3440x1440": [],
+   "3840x1600": [],
+   "5120x1440": [],
+   "7680x2160": [],
+   "3840x2160": [],
+   "5120x2880": [],
+   "6016x3384": [],
+   "7680x4320": [],
+   "279x417": [],
+   "280x417": [],
+   "281x417": [],
+   "319x417": [],
+   "320x417": [],
+   "321x417": [],
+   "359x417": [],
+   "360x417": [],
+   "361x417": [],
+   "379x417": [],
+   "380x417": [],
+   "381x417": [],
+   "399x417": [],
+   "400x417": [],
+   "401x417": [],
+   "639x417": [],
+   "640x417": [],
+   "641x417": [],
+   "767x417": [],
+   "768x417": [],
+   "769x417": [],
+   "1023x417": [],
+   "1024x417": [],
+   "1025x417": [],
+   "568x320": [],
+   "844x390": [],
+   "320x240": [],
+   "973x311": [],
+   "730x356": [],
+   "507x691": [],
+   "1280x800": [],
+   "1024x640": [],
+   "853x533": [],
+   "640x400": [],
+   "320x200": [],
+   "390x844@200%": []
+  }
+ },
+ "focus": {
+  "pausa": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "saida": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "limpar": [
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "metrics": {
+  "cls": 0.0002547926776056128,
+  "longTasks": 0,
+  "blocking": 0,
+  "first-paint": 240,
+  "first-contentful-paint": 332,
+  "lcp": 332,
+  "load": 237.40000000223517,
+  "fonts": [
+   "Fredoka",
+   "Nunito",
+   "Nunito",
+   "Nunito"
+  ]
+ }
+}

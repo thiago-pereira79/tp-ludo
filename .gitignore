@@ -1,0 +1,20 @@
+# Dependências e saídas de build
+node_modules/
+build/
+dist/
+dist-ssr/
+dev-dist/
+.vite/
+*.tsbuildinfo
+
+# Relatórios de teste
+coverage/
+playwright-report/
+test-results/
+
+# Ambiente local e histórico de edição
+.env*
+!.env.example
+.aistudio/
+.DS_Store
+*.log

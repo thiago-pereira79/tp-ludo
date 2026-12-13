@@ -1,0 +1,50 @@
+[
+  {
+    "cls": 0,
+    "tasks": 0,
+    "blocked": 0,
+    "first-paint": 228,
+    "first-contentful-paint": 272,
+    "lcp": 272,
+    "load": 226.89999999850988,
+    "slow": false,
+    "frame": 60,
+    "spacePause": false
+  },
+  {
+    "cls": 0,
+    "tasks": 0,
+    "blocked": 0,
+    "first-paint": 184,
+    "first-contentful-paint": 224,
+    "lcp": 224,
+    "load": 181.69999999925494,
+    "slow": false,
+    "frame": 60,
+    "spacePause": false
+  },
+  {
+    "cls": 0,
+    "tasks": 0,
+    "blocked": 0,
+    "first-paint": 204,
+    "first-contentful-paint": 232,
+    "lcp": 232,
+    "load": 200.09999999776483,
+    "slow": false,
+    "frame": 60,
+    "spacePause": false
+  },
+  {
+    "cls": 0.0002538446411272929,
+    "tasks": 1,
+    "blocked": 26,
+    "first-paint": 396,
+    "first-contentful-paint": 1344,
+    "lcp": 1344,
+    "load": 1218,
+    "slow": true,
+    "frame": 60,
+    "spacePause": false
+  }
+]

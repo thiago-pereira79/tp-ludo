@@ -1,0 +1,6 @@
+{
+  "name": "TP LUDO",
+  "description": "TP LUDO — Strategy. Chance. Intelligence. A premium single-player Ludo strategy board game with five levels of client-side AI, explainable decisions, match replay, and offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
