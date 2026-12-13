@@ -542,14 +542,6 @@ Consulte o arquivo [LICENSE](./LICENSE) para mais informações.
 
 O copyright autoral é **Copyright (c) 2026 Thiago Pereira**. Licenças de dependências, fontes e materiais de terceiros continuam aplicáveis.
 
-## 👨‍💻 Autor
-
-**Thiago Pereira**
-
-Desenvolvimento de software, UX Engineering, UI Design e inteligência artificial.
-
-GitHub: [thiago-pereira79](https://github.com/thiago-pereira79)
-
 ---
 
 💻 Desenvolvido por **Thiago Pereira**
