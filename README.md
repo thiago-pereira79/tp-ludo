@@ -1,16 +1,20 @@
 # 🎲 TP LUDO
 
 [![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-43C98B)](./LICENSE)
-![Em desenvolvimento](https://img.shields.io/badge/Status-Em%20desenvolvimento-FFC83D)
-![React + TypeScript + Vite](https://img.shields.io/badge/Stack-React%20%2B%20TypeScript%20%2B%20Vite-65A7FF)
-![Single-player](https://img.shields.io/badge/Modo-1%20humano%20%2B%203%20bots-FF6268)
-![Português BR](https://img.shields.io/badge/Interface-Portugu%C3%AAs%20BR-A78BFA)
+[![Publicado no GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-43C98B?logo=github)](https://thiago-pereira79.github.io/tp-ludo/)
+![React](https://img.shields.io/badge/React-Framework-61DAFB?logo=react&logoColor=20232A)
+![TypeScript](https://img.shields.io/badge/TypeScript-Linguagem-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)
 
-**Um jogador, três adversários e dezesseis peões.** Escolha sua cor e dispute a chegada ao centro com Pedro, Júlia e Lucas. O navegador cuida do dado, das decisões dos adversários e da retomada de partidas.
+Jogo de Ludo para uma pessoa contra três adversários controlados pelo computador. Escolha uma cor, mova seus peões e tente chegar ao centro primeiro.
 
-![Partida de TP LUDO com o tabuleiro entre os jogadores e o dado](./docs/screenshots/tabuleiro.png)
+**[Jogar TP LUDO](https://thiago-pereira79.github.io/tp-ludo/)**
 
-[Como jogar](#-como-jogar) · [Regras](#-regras-do-jogo) · [Adversários](#-adversários-e-inteligência-artificial) · [Execução local](#-como-executar-localmente) · [Publicação](#-publicação) · [Testes](#-verificações-do-projeto)
+## Captura do jogo
+
+![Partida de TP LUDO no desktop, com o tabuleiro, jogadores e controles do dado](./docs/screenshots/tabuleiro.png)
+
+[Como jogar](#-como-jogar) · [Regras](#-regras-do-jogo) · [Adversários e IA](#-adversários-e-inteligência-artificial) · [Execução local](#-como-executar-localmente) · [Verificações](#-verificações-do-projeto)
 
 ---
 
@@ -20,12 +24,9 @@ Desenvolvi o **TP LUDO** para explorar uma questão de estratégia do Ludo clás
 
 A partida é individual. As regras, os turnos e os cálculos da inteligência artificial rodam no navegador. O histórico fica no dispositivo e o jogo dispensa cadastro e servidor de partidas.
 
-Na implementação, separei as regras de negócio da interface para testar uma jogada sem precisar desenhar o tabuleiro. O mesmo motor atende ao jogador, aos adversários e às simulações. A interface combina controles por toque e teclado, animações ajustáveis e uma disposição que acompanha a largura da tela. O build estático e a publicação pelo GitHub Actions completam o projeto.
+Na implementação, separei as regras de negócio da interface para testar uma jogada sem precisar desenhar o tabuleiro. O mesmo motor atende ao jogador, aos adversários e às simulações. A interface combina controles por toque e teclado, animações ajustáveis e uma disposição que acompanha a largura da tela. O projeto é publicado no GitHub Pages por um workflow do GitHub Actions.
 
-**🔗 Jogue online · endereço previsto**  
-`https://thiago-pereira79.github.io/tp-ludo/`
-
-A publicação ainda precisa ser confirmada. O endereço dará acesso ao jogo pela internet. Os outros três participantes são sempre controlados pelo navegador. Depois do primeiro carregamento, o cache da PWA pode permitir novas partidas offline, conforme o suporte do navegador.
+Os três adversários são controlados pelo navegador. Depois do primeiro carregamento, o cache da PWA pode permitir novas partidas offline, conforme o suporte do navegador.
 
 ## 🚀 Principais recursos
 
@@ -44,7 +45,7 @@ A publicação ainda precisa ser confirmada. O endereço dará acesso ao jogo pe
 | Laboratório | Rota técnica para simular partidas entre bots com semente e parâmetros configuráveis. |
 | Responsividade | Grade adaptativa, menu compacto e controles por clique/toque. |
 | PWA | Manifesto, ícones, service worker e instalação quando oferecida pelo navegador. |
-| Publicação | Build estático e workflow preparado para verificar/publicar `dist/` no GitHub Pages. |
+| Publicação | Build estático e workflow de integração e publicação no GitHub Pages. |
 
 Estatísticas e conquistas também aparecem na área expansível do histórico. O [mapa de navegação](#mapa-de-navegação) indica onde encontrar cada tela.
 
@@ -472,47 +473,17 @@ Abra [localhost:4173/tp-ludo/](http://localhost:4173/tp-ludo/), entre no histór
 | `npm run verify:pages` | Conferir HTML, manifesto, dimensões dos ícones PNG, cópia dos arquivos públicos, Worker e precache. |
 | `npm run lint` | Verificar tipos com `tsc --noEmit`. |
 | `npm run test` | Executar Vitest uma vez. |
-| `npm run clean` | Remover `dist/` e `server.js`. É destrutivo e dispensável para publicar. |
+| `npm run clean` | Remover `dist/` e `server.js`. Use apenas quando precisar limpar os artefatos gerados. |
 
 O TypeScript é verificado por `lint`. Para os testes de navegador, utilize os binários de Chromium e WebKit correspondentes à versão de Playwright Core do lockfile. Com o build de Pages gerado, execute `npm run preview:pages -- --host 127.0.0.1 --port 5371 --strictPort`. Em outro terminal, na raiz do projeto, rode `node tests/responsive.mjs chromium`, `node tests/responsive.mjs webkit` e `node tests/touch.mjs`. Cada execução cria uma sessão de navegador isolada.
 
-## 🌐 Publicação
+## 🌐 Publicação e entrega contínua
 
-O destino é o repositório [thiago-pereira79/tp-ludo](https://github.com/thiago-pereira79/tp-ludo). O endereço previsto é `https://thiago-pereira79.github.io/tp-ludo/`. Confirme o endereço exibido pelo ambiente `github-pages` após a publicação.
+O TP LUDO está publicado em [thiago-pereira79.github.io/tp-ludo](https://thiago-pereira79.github.io/tp-ludo/) no GitHub Pages.
 
-### Por que o endereço usa `#`
+O modo `github-pages` configura a base `/tp-ludo/` no [Vite](./vite.config.ts) e usa `HashRouter` em [App.tsx](./src/App.tsx). Assim, rotas como `#/history` podem ser abertas e recarregadas no Pages. O build convencional usa a base `/` e `BrowserRouter`.
 
-O modo `github-pages` ativa a base `/tp-ludo/` no [Vite](./vite.config.ts) e o `HashRouter` em [App.tsx](./src/App.tsx). Ao recarregar `/tp-ludo/#/history`, o navegador solicita ao servidor apenas `/tp-ludo/`. O React Router lê o trecho depois de `#` e abre o histórico. Assim, cada tela pode ser recarregada sem configurar redirecionamentos no servidor.
-
-O desenvolvimento e o build convencional preservam a base `/` e o `BrowserRouter`. Uma hospedagem convencional deve servir `index.html` ao abrir uma rota interna diretamente. O Vite resolve os imports dinâmicos e o Worker. Os ícones, o manifesto, a página inicial e o escopo do service worker acompanham a base de cada build.
-
-### Configurar o GitHub
-
-1. Use o repositório **tp-ludo** na conta **thiago-pereira79**. Em uma instalação independente, crie o repositório antes de enviar os arquivos.
-2. Envie o conteúdo da raiz do projeto para a branch `main`. Inclua `.github/workflows/`, `.gitignore`, `package-lock.json`, as configurações, o código, os recursos públicos, os scripts, os testes e a documentação. Confira se `package.json` ficou na raiz.
-3. Em **Settings → Pages → Build and deployment → Source**, selecione **GitHub Actions**.
-4. Em **Actions → Publicar TP LUDO no GitHub Pages**, acompanhe a execução disparada pelo push. Se o primeiro envio ocorreu antes de ativar o Pages, selecione **Run workflow** na branch `main`.
-5. Aguarde a aprovação dos jobs `build` e `deploy`. Abra a URL informada pelo GitHub e teste o início de uma partida, a recarga de `#/history` e os ícones.
-
-O [workflow de publicação](./.github/workflows/deploy.yml) usa Node.js 24 com cache do npm. Instala com `npm ci`, verifica tipos e testes e gera o build de Pages. A verificação do artefato precisa passar antes do envio de **somente `dist/`**. O job de build tem acesso de leitura ao conteúdo e ao Pages. O job de deploy usa `pages: write` e `id-token: write`, com publicações serializadas pelo grupo de concorrência. O processo dispensa tokens pessoais.
-
-O [workflow de integração contínua](./.github/workflows/ci.yml) verifica os dois modos de build em pushes e pull requests para `main`. Se o repositório mudar de nome, revise a base no Vite, o caminho esperado em [verify-pages.mjs](./scripts/verify-pages.mjs) e os endereços desta documentação.
-
-### Atualizações futuras
-
-Com o repositório local conectado à origem correta, revise os arquivos incluídos antes de confirmar e enviar as alterações.
-
-```bash
-git status --short
-git add .
-git diff --cached --stat
-git commit -m "descreva a atualização"
-git push
-```
-
-Com Pages habilitado, pushes na `main` acionam verificações, build e publicação. Falhas de instalação, typecheck, testes ou build impedem o deploy.
-
-Consulte os [workflows oficiais de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) e [deploy estático com Vite](https://vite.dev/guide/static-deploy.html#github-pages).
+O [workflow de integração](./.github/workflows/ci.yml) verifica os builds convencional e Pages em alterações para `main`. O [workflow de publicação](./.github/workflows/deploy.yml) executa instalação, TypeScript, testes, build Pages e validação dos arquivos antes de publicar `dist/`. Ele roda em pushes para `main` e também permite disparo manual.
 
 ## 🔒 Segurança e privacidade
 
@@ -533,7 +504,7 @@ Não coloque chaves/tokens no código cliente ou em variáveis expostas pelo Vit
 | Unidade | 21 testes em seis arquivos sobre regras, geometria, dado, IA, tutorial e preferências. |
 | Integração | 16 testes em cinco arquivos sobre armazenamento, privacidade, estatísticas, nome, saída e configurações. |
 | Produção | Passaram os builds convencional e de Pages e a verificação do segundo artefato. |
-| Entrega | Os workflows estão configurados. A execução remota e a publicação dependem do GitHub. |
+| Entrega | Workflows de integração e publicação no GitHub Pages configurados. |
 
 A configuração atual não inclui ESLint. Os testes de navegador são executados separadamente do Vitest. O [relatório de validação](./docs/VALIDACAO.md) registra comandos, ambiente, alertas e limites da verificação.
 
@@ -542,18 +513,6 @@ A configuração atual não inclui ESLint. Os testes de navegador são executado
 No preview de Pages, o jogo iniciou uma partida com os três adversários e recuperou uma partida pausada após a recarga. A confirmação de saída levou à preparação. O histórico apresentou o abandono e permitiu rever os lances.
 
 Os testes do motor verificam capturas, casas seguras, a terceira rolagem consecutiva de seis e a vitória com chegada exata. A verificação no navegador cobre também menu, rotas, preferências e simulações de IA.
-
----
-
-## 📸 Screenshots
-
-O [tabuleiro em tela larga](./docs/screenshots/tabuleiro.png) aparece na abertura deste README. As imagens abaixo mostram a interface em telas estreitas.
-
-| Preparação | Partida no celular | Configurações |
-| --- | --- | --- |
-| ![Nome, cor, dificuldade e adversários](./docs/screenshots/inicio.png) | ![Tabuleiro e jogadores em tela estreita](./docs/screenshots/celular.png) | ![Cores, som, velocidades e movimento reduzido](./docs/screenshots/configuracoes.png) |
-
-As capturas vêm do histórico de desenvolvimento do jogo. As dimensões verificadas no navegador estão no [relatório de validação](./docs/VALIDACAO.md).
 
 ## 🧩 Possíveis evoluções futuras
 
